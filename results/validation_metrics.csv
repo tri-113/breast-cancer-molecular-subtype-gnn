@@ -1,0 +1,18 @@
+experiment,evaluation_context,accuracy,macro_f1,ari,nmi,silhouette,notes
+Logistic Regression baseline,outer_test_initial,0.8641,0.8657,,,,Preliminary baseline; preprocessing comparability review needed
+Random Forest (200 trees) baseline,outer_test_initial,0.835,0.8169,,,,Preliminary baseline
+RBF-SVM (C=1) baseline,outer_test_initial,0.8544,0.8661,,,,Scale-sensitive; standardisation review needed
+GCN,inner_validation,0.4458,0.1542,,,,Prediction collapse toward LumA; approximate accuracy as recorded
+Corrected original-scale GAT,inner_validation,0.6988,0.6376,,,,Best epoch 18; imputer fit on inner train only
+Corrected standardised GAT,inner_validation,0.6988,0.5485,,,,Best epoch 23; scaler and imputer fit on inner train only
+Final original-scale GAT,outer_test_initial,0.7184,0.5454,,,,Initial held-out test evaluated once; subsequently inspected
+K-means clustering,inner_train_clustering,,,0.3946,0.519,0.0756,"500 variable genes; clustering metrics, not classification metrics"
+K-means clustering,inner_validation_clustering,,,0.4253,0.609,0.0724,Fixed training-fitted selector/scaler/KMeans applied to validation
+GAT representation + LR,inner_validation_feature_fusion,0.7711,0.7799,,,,8-D GAT embedding; training embeddings in-sample
+K-means distances + LR,inner_validation_feature_fusion,0.8072,0.8343,,,,Four centroid distances; KMeans training distances in-sample
+GAT embedding + K-means distances + LR,inner_validation_feature_fusion,0.8434,0.8563,,,,12-D fusion; in-sample GAT embeddings on training patients; exploratory
+Direct GAT OOF predictions,inner_train_oof,0.6067,0.5688,,,,5-fold OOF; newer loss reduction sum; 18 epochs
+Direct full-training GAT,inner_validation_crossfit_run,0.5783,0.4636,,,,Different optimisation objective from earlier corrected run
+GAT probabilities + LR,inner_validation_crossfit_stacking,0.6145,0.5211,,,,Cross-fitted GAT probabilities
+K-means distances + LR,inner_validation_crossfit_stacking,0.8072,0.8343,,,,KMeans distance training features not cross-fitted
+GAT probabilities + K-means distances + LR,inner_validation_crossfit_stacking,0.7831,0.796,,,,OOF GAT; KMeans training distances in-sample; not fully nested

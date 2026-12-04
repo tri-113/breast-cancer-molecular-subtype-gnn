@@ -13,7 +13,7 @@ The work investigates whether a STRING protein functional-association graph can 
 
 ## Current status
 
-This repository starter documents the dataset preparation, STRING graph construction and modelling experiments completed so far. The experiments are exploratory. No final claim that a GNN outperforms conventional machine learning is made.
+This repository documents the dataset preparation, STRING graph construction and modelling experiments completed so far. The experiments are exploratory. No final claim that a GNN outperforms conventional machine learning is made.
 
 - Dataset matching and quality checks completed for 547 samples.
 - A four-class tumour cohort of 514 samples was prepared.
@@ -48,7 +48,7 @@ See [docs/EXPERIMENT_LOG.md](docs/EXPERIMENT_LOG.md) and [results/validation_met
 | Primary graph threshold | combined_score ≥ 400 for broad graph analysis |
 | GAT graph threshold | combined_score ≥ 700; 475,964 directed edges in the GAT edge representation |
 
-**Data handling:** raw expression, subtype and STRING files are intentionally not included in this starter archive. Recreate the data locally from the original sources and follow their access/usage terms. Do not commit credentials, private data, or large raw files without reviewing the applicable terms.
+**Data handling:** raw expression, subtype and STRING files are intentionally not included in this repository. Recreate the data locally from the original sources and follow their access/usage terms. Do not commit credentials, private data, or large raw files without reviewing the applicable terms.
 
 ## Repository layout
 
@@ -60,8 +60,7 @@ See [docs/EXPERIMENT_LOG.md](docs/EXPERIMENT_LOG.md) and [results/validation_met
 ├── data/
 │   └── README.md
 ├── docs/
-│   ├── EXPERIMENT_LOG.md
-│   └── Breast_Cancer_GNN_Research_Companion_Updated_03Dec2026.docx
+│   └── EXPERIMENT_LOG.md
 ├── models/
 │   └── README.md
 ├── notebooks/
@@ -73,7 +72,7 @@ See [docs/EXPERIMENT_LOG.md](docs/EXPERIMENT_LOG.md) and [results/validation_met
     └── README.md
 ```
 
-The original working notebooks and complete source scripts have not yet been added to this starter archive. Add the actual project notebooks/scripts before presenting the repository as fully reproducible.
+The original working notebooks and complete source scripts have not yet been added. The notebook/source folders are explicit placeholders; no implementation has been fabricated. Add the actual project notebooks and scripts before presenting the repository as fully reproducible.
 
 ## Environment
 
@@ -91,7 +90,3 @@ The recorded development environment included Python 3.13.9, PyTorch 2.15.0+cu13
 ## Next work (paused)
 
 The project is paused at the end of the cross-fitted stacking diagnostic stage. Remaining priorities include controlled graph ablations (real STRING graph vs no biological edges / suitable randomised control), consistent nested or cross-fitted evaluation, model selection, explainability, pathway analysis, external validation where compatible, and manuscript preparation.
-
-## Current documentation
-
-The accompanying research companion contains the longer project narrative and previous progress history. The experiment log in this repository adds the 4 December cross-fitting results and their limitations.

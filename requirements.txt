@@ -1,0 +1,13 @@
+# Core research dependencies; pin a tested environment before release.
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+networkx
+matplotlib
+seaborn
+jupyter
+notebook
+torch
+torch-geometric
