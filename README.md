@@ -13,7 +13,7 @@ The work investigates whether a STRING protein functional-association graph can 
 
 ## Current status
 
-This repository documents the dataset preparation, STRING graph construction and modelling experiments completed so far. The experiments are exploratory. No final claim that a GNN outperforms conventional machine learning is made.
+This repository includes the main research Jupyter notebook and documentation for the experiments completed so far. The experiments are exploratory. No final claim that a GNN outperforms conventional machine learning is made.
 
 - Dataset matching and quality checks completed for 547 samples.
 - A four-class tumour cohort of 514 samples was prepared.
@@ -21,6 +21,14 @@ This repository documents the dataset preparation, STRING graph construction and
 - STRING v12.5 functional associations were used to build the graph.
 - Conventional ML baselines, GCN, Gene-Aware Residual GAT, K-means and hybrid experiments have been run.
 - Explainability/pathway attribution and external validation have **not** yet been completed.
+
+## Main notebook
+
+The main research implementation is [`notebooks/GNN_Genes.ipynb.gz`](notebooks/GNN_Genes.ipynb.gz), a gzip-compressed Jupyter notebook. Download it and decompress it to obtain `GNN_Genes.ipynb`, then open that file in Jupyter Notebook or JupyterLab.
+
+Notebook outputs and execution counters have been cleared; the experiment code remains. The notebook has not yet been run end-to-end after path cleanup.
+
+The notebook includes data checks, STRING mapping and graph construction, conventional ML baselines, GCN, Gene-Aware Residual GAT, differential-expression exploration, K-means, hybrid feature fusion and five-fold cross-fitted GAT probability stacking.
 
 ## Selected exploratory results
 
@@ -64,6 +72,7 @@ See [docs/EXPERIMENT_LOG.md](docs/EXPERIMENT_LOG.md) and [results/validation_met
 ├── models/
 │   └── README.md
 ├── notebooks/
+│   ├── GNN_Genes.ipynb.gz
 │   └── README.md
 ├── results/
 │   ├── README.md
@@ -72,7 +81,7 @@ See [docs/EXPERIMENT_LOG.md](docs/EXPERIMENT_LOG.md) and [results/validation_met
     └── README.md
 ```
 
-The original working notebooks and complete source scripts have not yet been added. The notebook/source folders are explicit placeholders; no implementation has been fabricated. Add the actual project notebooks and scripts before presenting the repository as fully reproducible.
+The main project implementation is currently organised as one sequential notebook. The `src/` and `models/` directories remain documentation placeholders; reusable modules and model artefacts have not yet been separated from the notebook.
 
 ## Environment
 

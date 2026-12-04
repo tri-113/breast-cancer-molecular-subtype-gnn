@@ -1,13 +1,14 @@
-# Core research dependencies; pin a tested environment before release.
+# Core dependencies for the breast-cancer GNN research notebook.
+# Install a CUDA-matched PyTorch and PyTorch Geometric build for your system.
 numpy
 pandas
 scipy
 scikit-learn
-statsmodels
 networkx
 matplotlib
 seaborn
+requests
 jupyter
-notebook
+ipykernel
 torch
 torch-geometric
